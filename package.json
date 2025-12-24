@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "description": "सावरा - Just Help Nidhi Limited Website Root",
   "scripts": {
-    "dev": "cd finance-website/finance-website-build && npm run dev",
-    "build": "cd finance-website/finance-website-build && npm run build",
-    "start": "cd finance-website/finance-website-build && npm run start",
+     "build": "cd finance-website && npm run build",
+  "dev": "cd finance-website && npm run dev",
+  "start": "cd finance-website && npm run start",
     "lint": "cd finance-website/finance-website-build && npm run lint",
     "install-deps": "cd finance-website/finance-website-build && npm install"
   },
