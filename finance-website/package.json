@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "description": "सावरा - Just Help Nidhi Limited Website",
   "scripts": {
-  "dev": "next dev",
-  "build": "next build",
-  "start": "next start"
-},
-
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
   "keywords": [
     "sawra",
     "nidhi",
