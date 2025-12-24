@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "description": "सावरा - Just Help Nidhi Limited Website",
   "scripts": {
-    "dev": "cd finance-website-build && npm run dev",
-    "build": "cd finance-website-build && npm run build",
-    "start": "cd finance-website-build && npm run start",
-    "lint": "cd finance-website-build && npm run lint"
-  },
+  "dev": "next dev",
+  "build": "next build",
+  "start": "next start"
+},
+
   "keywords": [
     "sawra",
     "nidhi",
