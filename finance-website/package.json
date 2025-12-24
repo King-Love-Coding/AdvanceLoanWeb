@@ -8,6 +8,15 @@
     "start": "cd finance-website-build && npm run start",
     "lint": "cd finance-website-build && npm run lint"
   },
-  "keywords": ["sawra", "nidhi", "finance"],
-  "author": "सावरा - Just Help Nidhi Limited"
+  "keywords": [
+    "sawra",
+    "nidhi",
+    "finance"
+  ],
+  "author": "सावरा - Just Help Nidhi Limited",
+  "dependencies": {
+    "next": "^16.1.1",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  }
 }
