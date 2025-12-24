@@ -1,0 +1,6 @@
+node_modules/
+.next/
+finance-website/node_modules/
+finance-website/finance-website-build/
+finance-website/.vscode/
+finance-website/__MACOSX/

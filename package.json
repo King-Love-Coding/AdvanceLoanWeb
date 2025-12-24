@@ -1,0 +1,15 @@
+{
+  "name": "sawra-website",
+  "version": "1.0.0",
+  "description": "सावरा - Just Help Nidhi Limited Website Root",
+  "scripts": {
+    "dev": "cd finance-website/finance-website-build && npm run dev",
+    "build": "cd finance-website/finance-website-build && npm run build",
+    "start": "cd finance-website/finance-website-build && npm run start",
+    "lint": "cd finance-website/finance-website-build && npm run lint",
+    "install-deps": "cd finance-website/finance-website-build && npm install"
+  },
+  "keywords": ["sawra", "nidhi", "finance", "website"],
+  "author": "सावरा - Just Help Nidhi Limited",
+  "license": "MIT"
+}
